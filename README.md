@@ -86,10 +86,6 @@ Start Server
 - NodeJS version `18.15.*+`
 
 
-## Contributing
-
-We welcome contributions from developers who want to help improve my **ARR links** web app. To contribute, please follow these steps:
-
 0. Create issue
 1. Fork the repository on GitHub.
 2. Make your changes and commit them to your forked repository.
@@ -98,20 +94,12 @@ We welcome contributions from developers who want to help improve my **ARR links
 
 ---
 
-## Feedback
 
-If you have any feedback, please reach out to us via the following way
-
-- [Linkedin](https://www.linkedin.com/in/amanrajrana)
 
 ----
 
 
 ## Authors
-**_Aman Raj Rana_**
+**Pankaj Kumar Mandal**
 
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanrajrana)
-[![github](https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amanrajrana)
 
-## 🚀 About Me
-MERN developer | ReactJS 🚀 MongoDB 📊 Express 🛠️ NodeJS 💻 | Clean code enthusiast | Agile methodologies | Let's build amazing web apps! 🌐
